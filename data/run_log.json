@@ -1,5 +1,18 @@
 [
   {
+    "time": "2026-12-17T05:00:27Z",
+    "status": "ZeroWrite",
+    "sources_total": 28,
+    "sources_ok": 28,
+    "sources_skip": 0,
+    "sources_fail": 0,
+    "articles_fetched": 1291,
+    "articles_scored": 1291,
+    "writes_created": 0,
+    "writes_updated": 0,
+    "writes_skipped": 15
+  },
+  {
     "time": "2026-12-16T22:05:19Z",
     "status": "ZeroWrite",
     "sources_total": 28,
@@ -632,19 +645,6 @@
     "sources_fail": 2,
     "articles_fetched": 1312,
     "articles_scored": 1312,
-    "writes_created": 0,
-    "writes_updated": 0,
-    "writes_skipped": 15
-  },
-  {
-    "time": "2026-11-22T23:21:04Z",
-    "status": "ZeroWrite",
-    "sources_total": 28,
-    "sources_ok": 28,
-    "sources_skip": 0,
-    "sources_fail": 0,
-    "articles_fetched": 1416,
-    "articles_scored": 1416,
     "writes_created": 0,
     "writes_updated": 0,
     "writes_skipped": 15
