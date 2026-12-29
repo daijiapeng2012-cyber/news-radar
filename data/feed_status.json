@@ -1,114 +1,114 @@
 {
   "TechCrunch": {
     "fail_count": 0,
-    "last_ok": "2026-12-29T17:45:13Z"
+    "last_ok": "2026-12-29T23:11:53Z"
   },
   "BBC News 国际": {
     "fail_count": 0,
-    "last_ok": "2026-12-29T17:45:13Z"
+    "last_ok": "2026-12-29T23:11:54Z"
   },
   "The Verge": {
     "fail_count": 0,
-    "last_ok": "2026-12-29T17:45:14Z"
+    "last_ok": "2026-12-29T23:11:54Z"
   },
   "Wired": {
     "fail_count": 0,
-    "last_ok": "2026-12-29T17:45:14Z"
+    "last_ok": "2026-12-29T23:11:54Z"
   },
   "The Guardian World": {
     "fail_count": 0,
-    "last_ok": "2026-12-29T17:45:14Z"
+    "last_ok": "2026-12-29T23:11:54Z"
   },
   "Ars Technica": {
     "fail_count": 0,
-    "last_ok": "2026-12-29T17:45:14Z"
+    "last_ok": "2026-12-29T23:11:54Z"
   },
   "Hacker News": {
     "fail_count": 0,
-    "last_ok": "2026-12-29T17:45:15Z"
+    "last_ok": "2026-12-29T23:11:54Z"
   },
   "MIT Technology Review": {
     "fail_count": 0,
-    "last_ok": "2026-12-29T17:45:15Z"
+    "last_ok": "2026-12-29T23:11:55Z"
   },
   "OpenAI News": {
     "fail_count": 0,
-    "last_ok": "2026-12-29T17:45:15Z"
+    "last_ok": "2026-12-29T23:11:55Z"
   },
   "DeepMind Blog": {
     "fail_count": 0,
-    "last_ok": "2026-12-29T17:45:16Z"
+    "last_ok": "2026-12-29T23:11:55Z"
   },
   "Google AI Blog": {
     "fail_count": 0,
-    "last_ok": "2026-12-29T17:45:16Z"
+    "last_ok": "2026-12-29T23:11:55Z"
   },
   "VentureBeat AI": {
     "fail_count": 0,
-    "last_ok": "2026-12-29T17:45:19Z"
+    "last_ok": "2026-12-29T23:11:57Z"
   },
   "Reuters World": {
     "fail_count": 0,
-    "last_ok": "2026-12-29T17:45:19Z"
+    "last_ok": "2026-12-29T23:11:58Z"
   },
   "AP News": {
     "fail_count": 0,
-    "last_ok": "2026-12-29T17:45:19Z"
+    "last_ok": "2026-12-29T23:11:58Z"
   },
   "Al Jazeera": {
     "fail_count": 0,
-    "last_ok": "2026-12-29T17:45:19Z"
+    "last_ok": "2026-12-29T23:11:58Z"
   },
   "The Economist": {
     "fail_count": 0,
-    "last_ok": "2026-12-29T17:45:20Z"
+    "last_ok": "2026-12-29T23:11:58Z"
   },
   "Financial Times": {
     "fail_count": 0,
-    "last_ok": "2026-12-29T17:45:20Z"
+    "last_ok": "2026-12-29T23:11:59Z"
   },
   "Bloomberg Tech": {
     "fail_count": 0,
-    "last_ok": "2026-12-29T17:45:21Z"
+    "last_ok": "2026-12-29T23:11:59Z"
   },
   "NYT Technology": {
     "fail_count": 0,
-    "last_ok": "2026-12-29T17:45:21Z"
+    "last_ok": "2026-12-29T23:12:00Z"
   },
   "InfoQ AI": {
     "fail_count": 0,
-    "last_ok": "2026-12-29T17:45:21Z"
+    "last_ok": "2026-12-29T23:12:00Z"
   },
   "IEEE Spectrum": {
     "fail_count": 0,
-    "last_ok": "2026-12-29T17:45:22Z"
+    "last_ok": "2026-12-29T23:12:01Z"
   },
   "NPR Technology": {
     "fail_count": 0,
-    "last_ok": "2026-12-29T17:45:22Z"
+    "last_ok": "2026-12-29T23:12:01Z"
   },
   "CNBC Economy": {
     "fail_count": 0,
-    "last_ok": "2026-12-29T17:45:22Z"
+    "last_ok": "2026-12-29T23:12:01Z"
   },
   "WSJ World News": {
     "fail_count": 0,
-    "last_ok": "2026-12-29T17:45:22Z"
+    "last_ok": "2026-12-29T23:12:01Z"
   },
   "The Guardian Tech": {
     "fail_count": 0,
-    "last_ok": "2026-12-29T17:45:22Z"
+    "last_ok": "2026-12-29T23:12:01Z"
   },
   "联合早报": {
     "fail_count": 0,
-    "last_ok": "2026-12-29T17:45:23Z"
+    "last_ok": "2026-12-29T23:12:01Z"
   },
   "NHK World": {
     "fail_count": 0,
-    "last_ok": "2026-12-29T17:45:23Z"
+    "last_ok": "2026-12-29T23:12:02Z"
   },
   "MarketWatch": {
     "fail_count": 0,
-    "last_ok": "2026-12-29T17:45:24Z"
+    "last_ok": "2026-12-29T23:12:02Z"
   }
 }
